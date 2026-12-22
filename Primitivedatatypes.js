@@ -1,0 +1,18 @@
+let firstname = "Aravind";
+let companyname = "PayDec26";
+let mobilenumber = 1234567890;
+let emailid = "aravind@gmail.com";
+let isautomationengineer = true;
+let hasplaywright = null;
+console.log(firstname);
+console.log (typeof firstname);
+console.log(companyname);
+console.log(typeof companyname);
+console.log(mobilenumber);
+console.log(typeof mobilenumber);
+console.log(emailid);
+console.log(typeof emailid);
+console.log(isautomationengineer);
+console.log(typeof isautomationengineer);
+console.log(hasplaywright);
+console.log(typeof hasplaywright);
