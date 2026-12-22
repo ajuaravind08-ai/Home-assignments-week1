@@ -1,12 +1,12 @@
-function numbertype (number) {
+function numbertype(number) {
     if (number > 0){
-        return ('positive');
+        return (positive);
     } else if (number <0) {
-        return ('negative');
+        return (negative);
     } else {
-        return ('neutral')
+        return (zero);
     }
 }
-let number = 0;
-let result = numbertype (number)
+let number = 7.5;
+let result = numbertype(number);
 console.log(result);

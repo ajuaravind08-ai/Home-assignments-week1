@@ -1,4 +1,3 @@
-
 function isoddoreven (number) {
     if (number % 2 === 0){
         return "Even";
@@ -7,6 +6,6 @@ function isoddoreven (number) {
         return "Odd";
     }
 }
-let number = 7; 
+let number = 7.5; 
 let result = isoddoreven (number);
 console.log(result);
